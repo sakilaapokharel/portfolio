@@ -1,180 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sakila Creates</title>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakila Pokharel</title>
+<meta name="claude:search" content="Home page of a personal portfolio website for a computer science student and UX designer working on AI safety and human-centered design. Visitors read a short intro, see a two-circle diagram, preview machine learning projects and design case studies, then move to dedicated pages or get in touch. Warm cream page with large serif headings and an orange accent.">
+<meta name="description" content="Sakila Pokharel — M.Sc. Computer Science (University of Freiburg) and UX designer working on AI safety and human-centered design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
+<body data-welcome>
 
-<body>
-    <section class="body-container">
-    <header>
-        <section class="header-container">
-            <section class="top-bar">
-                <p id="name-desktop">Sakila Pokharel.</p>
-                <p id="name-phone">Hi, Welcome!</p>
-                <p id="open">Open for any collaborations and offers.</p>
-                <img src="img/hamburger-icon.png" alt="" id="bar">
-            </section>
+<header class="auto" id="hdr">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-current="page">Sakila Pokharel<b>.</b></a>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="ai.html"><small>01</small>AI/ML</a></li>
+        <li><a href="design.html"><small>02</small>UX design</a></li>
+        <li><a href="creative.html"><small>03</small>Creative</a></li>
+        <li><a href="cv.pdf" target="_blank" rel="noopener"><small>04</small>CV</a></li>
+        <li><a href="mailto:sakila.work@gmail.com"><small>05</small>Contact</a></li>
+      </ul>
+    </nav>
+    <span class="open"><i></i>Open to collaborations &amp; offers</span>
+    <button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+</header>
 
-        <section id="navresponsive">
-            <ul class="nav-links">
-                <li><a href="#case-studies"><div class="num">01</div><div class="nav-item">Works</div></a></li>
-                <li><a href="gallery.html"><div class="num">02</div><div class="nav-item">Gallery</div></a></li>
-                <li><a href="https://dribbble.com/sakila_creates"><div class="num">03</div><div class="nav-item">Dribbble</div></a></li>
-                <li><a href="pages/contact.html"><div class="num">04</div><div class="nav-item">Resume</div></a></li>
-                <li><a href="mailto: sakila.work@gmail.com"><div class="num">05</div><div class="nav-item">Contact</div></a></li>
-                <img id="close" src="img/cross-icon.png" alt="cross">
-            </ul>
-        </section>
-
-        <section class="top-name">
-            <div class="name">
-                <h1>SAKILA</h1>
-                <h2>.CREATES</h2>
-                <div class="arrow-container">
-                    <img src="img/arrow.png" alt="arrow" class="arrow-img"> 
-                </div>
-            </div>
-            
-            <div class="designation">
-                <h3>a Visual UX Designer</h3>
-            </div>
-        </section>
-
-        <section class="nav">
-            <ul class="nav-links">
-                <li><a href="#case-studies"><div class="num">01</div><div class="nav-item">Works</div></a></li>
-                <li><a href="gallery.html"><div class="num">02</div><div class="nav-item">Gallery</div></a></li>
-                <li><a href="https://dribbble.com/sakila_creates"><div class="num">03</div><div class="nav-item">Dribbble</div></a></li>
-                <li><a href="pages/contact.html"><div class="num">04</div><div class="nav-item">Resume</div></a></li>
-                <li><a href="mailto: sakila.work@gmail.com"><div class="num">05</div><div class="nav-item">Contact</div></a></li>
-            </ul>
-        </section>
-
-
-        <section class="header-desc">
-            <div class="desc-left">
-                <div class="first-line">
-                        <div id="research">Research.</div>
-                        <div id="design">Design.</div>
-                        <div id="experience">Experience.</div>
-                </div>
-
-                <div class="second-line">Find me seeking and shaping experiences on-screen & off.</div>
-                <div class="third-line">and more.</div>
-            </div>
-
-            <div class="right-desc">
-                <a href="#case-studies">
-                    <button class="explore-button"><span>Explore More</span><img src="img/down-icon.png" alt="Icon"></button>
-                </a>
-
-                <div id="design">for design things, a bit about me and alot of my world.</div>
-                <!-- <div id="design">Also leaning towards UX in AI these days.</div> -->
-            </div>
-        </section>
-
-    </header>
-
-    <body>
-        <div class="contact-button">
-            <a href="mailto:sakila.work@gmail.com">
-              <img src="img/mail-icon.png" alt="Mail">
-            </a>
-        </div>
-        
-
-        <div class="feature">
-            <img src="img/Features.png" alt="feature" id="desktop-feature-img">
-            <img src="img/Features-mobile.png" alt="feature" id="mobile-feature-img">
-
-        </div>
-        <!-- <section id="offer-container">
-            <div class="offer">
-                <p class="heading">How can I help?</p>
-                <p>Transforming ideas into remarkable projects through the realm of creative and visual design. From crafting captivating branding to creating compelling digital content for brands, every design is not just aesthetic but meaningful, turning leads into conversions. Currently delving deeper into AI-based UX projects. Let's collaborate and innovate!</p>
-                <div class="offer-cards">
-                    <div class="offercard">
-                        <p class="topic">UI/UX Design</p>
-                        <p class="build">I design clean websites/applications that your users will love.</p>
-                        <img src="img/mockup1.png" alt="">
-                    </div>
-                    <div class="offercard">
-                        <p class="topic">UI/UX Design</p>
-                        <p class="build">I design clean websites/applications that your users will love.</p>
-                        <img src="img/mockup1.png" alt="">
-                    </div>
-                    <div class="offercard">
-                        <p class="topic">UI/UX Design</p>
-                        <p class="build">I design clean websites/applications that your users will love.</p>
-                        <img src="img/mockup1.png" alt="">
-                    </div>
-                </div> -->
-        </section>
-        
-        
-        
-        </div>
-
-
-        
-
-
-
-
-
-
-
-        <!-- <section class="works" id="case-studies">
-            <div class="heading">
-                <h1>Checkout</h1>
-                <h3>My selected works</h3>
-            </div>
-
-            <div class="card-row">
-                <a href="https://dribbble.com/shots/23598993-Docsliner-A-GenAI-Platform-for-Document-Streamlining">
-                    <div class="card">
-                        <img src="img/work-1.png" alt="">
-                        <h4>Docsliner - A GenAI Platform for Document Streamlining</h4>
-                        <p>Web Application Case Study</p>
-                    </div>
-                </a>
-                
-
-                <a href="https://dribbble.com/shots/22786459-Designer-Community-Website-Concept">
-                    <div class="card">
-                        <img src="img/work-2.png" alt="">
-                        <h4>Designer Community Website Concept</h4>
-                        <p>Website Design Challenge</p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="card-row">
-                <a href="https://dribbble.com/shots/22786459-Designer-Community-Website-Concept">
-                    <div class="card">
-                        <img src="img/work-2.png" alt="">
-                        <h4>Designer Community Website Concept</h4>
-                        <p>Website Design Challenge</p>
-                    </div>
-                </a>
-                
-                <a href="https://dribbble.com/shots/23598993-Docsliner-A-GenAI-Platform-for-Document-Streamlining">
-                    <div class="card">
-                        <img src="img/work-1.png" alt="">
-                        <h4>Docsliner - A GenAI Platform for Document Streamlining</h4>
-                        <p>Web Application Case Study</p>
-                    </div>
-                </a>
-            </div>
-            
-        </section> -->
+<style>
+header.auto{position:fixed;left:0;right:0;transform:translateY(-105%);transition:transform .35s ease}
+header.auto.show{transform:none}
+#top{padding-top:clamp(10px,1.4vw,18px);padding-bottom:clamp(28px,3vw,40px)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.topbar .logo{font-size:20px}
+.topbar .mono{font-size:24px;letter-spacing:.02em}
+.topbar .open{display:flex}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(16px,2vw,28px) clamp(8px,1vw,16px)}
+.hero h1{font-size:clamp(36px,min(5.2vw,10.5vh),80px);letter-spacing:-.02em;line-height:.95}
+.hero h1 .dot{color:var(--ink);font-weight:inherit}
+.hero h1 span{display:block;font-weight:600;color:var(--orink);white-space:nowrap;letter-spacing:-.01em}
+.hero h1 .hi{display:block;font:400 clamp(22px,min(2.6vw,5vh),40px)/1.2 Lato,system-ui,sans-serif;color:var(--ink);letter-spacing:0;margin-bottom:.3em}
+.hero h1 em{display:block;font:300 clamp(17px,1.8vw,22px)/1.4 Lato,sans-serif;color:var(--soft);margin-top:22px;letter-spacing:0}
+.hero h1 em i{font-style:normal;color:var(--or)}
+.art{width:100%;max-width:min(540px,62vh);justify-self:center}
+.art svg{width:100%;height:auto;display:block}
+.art .ln{fill:none;stroke:var(--ink);stroke-width:1.1}
+.art .lbl{font-family:'Playfair Display',Georgia,serif;fill:var(--ink)}
+.art .sub{font-family:Lato,sans-serif;fill:var(--ink);opacity:.62}
+.art .ring .ln{fill:transparent;transition:stroke .3s,stroke-width .3s}
+.art .ring:hover .ln{stroke:var(--or);stroke-width:1.6}
+.art:has(.ring[href="ai.html"]:hover) .top .ln:first-child,.art:has(.ring[href="design.html"]:hover) .top .ln:last-child{stroke:var(--or);stroke-width:1.6}
+.art .lensfill{transform-box:fill-box;transform-origin:center;transition:transform .35s ease}
+.art .lens:hover .lensfill{transform:scale(1.04)}
+.art .top{pointer-events:none}
+.art .top .ln{transition:stroke .3s,stroke-width .3s}
+.art .why{font-family:Lato,sans-serif;fill:var(--soft);opacity:0;transition:opacity .35s}
+.art:has(.lens:hover) .why{opacity:1}
+.art .mv{transition:transform .4s ease}
+.art .cr:hover .mv{transform:translate(-12px,-12px)}
+.art .tint{transition:opacity .4s}
+.art .cr:hover .tint{opacity:.5}
+.art a{outline:none}.art a:focus-visible .ln{stroke:var(--or);stroke-width:2}
+.bignav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px 24px;padding-block:clamp(10px,1.4vw,18px)}
+.bignav a{text-decoration:none;display:flex;flex-direction:column;font-weight:700;font-size:clamp(17px,1.6vw,21px);line-height:1.3;transition:color .25s;min-height:44px}
+.bignav a small{font-weight:300;font-size:clamp(15px,1.4vw,19px);color:var(--soft)}
+.bignav a:hover{color:var(--orink)}
+.intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;padding-top:clamp(14px,1.8vw,24px)}
+.intro .lead{margin:0}
+.intro .lead i{font-family:var(--serif);color:var(--orink)}
+.intro .cta{justify-content:flex-end}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.art{max-width:360px}.intro{grid-template-columns:1fr}.intro .cta{justify-content:flex-start}}
+@media(max-width:600px){.topbar .open{display:none}.bignav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="top">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="logo mono" href="index.html" aria-label="Sakila Pokharel, home">SP<b>.</b></a>
+      <span class="open"><i></i>Open to collaborations &amp; offers</span>
+    </div>
+    <div class="hero">
+      <h1><small class="hi">Hi, it’s</small><span>Sakila Pokharel<b class="dot">.</b></span><em>AI/ML <i>·</i> Human-centered design <i>·</i> Brand &amp; creative</em></h1>
+      <div class="art">
+        <svg viewBox="4 20 556 420" role="img" aria-label="Diagram: two overlapping ovals, AI/ML and design, meet at human-centered AI. A small oval, creative, touches the design oval.">
+          <defs>
+            <clipPath id="vA"><ellipse cx="180" cy="250" rx="165" ry="125"/></clipPath>
+            <clipPath id="vB"><ellipse cx="380" cy="250" rx="165" ry="125"/></clipPath>
+          </defs>
+          <a href="ai.html" class="ring" data-cur="AI/ML →"><ellipse class="ln" cx="180" cy="250" rx="165" ry="125"/></a>
+          <a href="design.html" class="ring" data-cur="Design →"><ellipse class="ln" cx="380" cy="250" rx="165" ry="125"/></a>
+          <g class="lens" data-cur="Human-centered AI">
+            <g class="lensfill" clip-path="url(#vA)"><ellipse cx="380" cy="250" rx="165" ry="125" fill="var(--or)"/></g>
+            <circle cx="280" cy="250" r="3.5" fill="#fff"/>
+          </g>
+          <g class="top"><ellipse class="ln" cx="180" cy="250" rx="165" ry="125"/><ellipse class="ln" cx="380" cy="250" rx="165" ry="125"/></g>
+          <text class="lbl" x="102" y="248" text-anchor="middle" font-size="25">AI/ML</text>
+          <text class="sub" x="102" y="272" text-anchor="middle" font-size="14">Safety · Agentic AI</text>
+          <text class="lbl" x="458" y="248" text-anchor="middle" font-size="25" font-style="italic">Design</text>
+          <text class="sub" x="458" y="272" text-anchor="middle" font-size="14">Human-centered UX</text>
+          <path d="M280 242V78" stroke="var(--ink)" stroke-width=".8" stroke-dasharray="2 4"/>
+          <text x="280" y="44" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="20" font-style="italic" fill="var(--orink)">human-centered AI</text>
+          <text class="why" x="280" y="66" text-anchor="middle" font-size="13">Where ML meets people: AI you can understand and trust.</text>
+          <a href="creative.html" class="cr" data-cur="sakila.creates ↗">
+            <g clip-path="url(#vB)"><ellipse class="mv tint" cx="496" cy="375" rx="60" ry="44" fill="var(--or)" opacity=".22"/></g>
+            <g class="mv">
+              <ellipse cx="496" cy="375" rx="60" ry="44" fill="transparent" stroke="var(--soft)" stroke-width="1" stroke-dasharray="3 5"/>
+              <text class="lbl" x="500" y="386" text-anchor="middle" font-size="17" font-style="italic">Creative</text>
+              <text class="sub" x="500" y="403" text-anchor="middle" font-size="12">on the side</text>
+            </g>
+          </a>
+        </svg>
+      </div>
+    </div>
+    <nav class="bignav" id="bignav" aria-label="Sections">
+      <a href="ai.html"><small>01</small>AI/ML</a>
+      <a href="design.html"><small>02</small>UX design</a>
+      <a href="creative.html"><small>03</small>Creative</a>
+      <a href="cv.pdf" target="_blank" rel="noopener"><small>04</small>CV</a>
+      <a href="mailto:sakila.work@gmail.com"><small>05</small>Contact</a>
+    </nav>
+    <div class="intro">
+      <p class="lead">M.Sc. Computer Science at the University of Freiburg, with a background in UX design, trying to bridge machine learning and human-centered design to build safer AI that is useful, transparent and worthy of trust, <i>hopefully bringing the human touch back into AI.</i></p>
+      <div class="cta">
+        <a class="btn solid" href="ai.html">Explore my work →</a>
+        <a class="btn" href="mailto:sakila.work@gmail.com">Email me</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 
-    </section> 
-    <script src="script.js"></script>
+<script>
+{
+  const hdr=document.getElementById('hdr'),big=document.getElementById('bignav');
+  const io=new IntersectionObserver(([e])=>hdr.classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0));
+  io.observe(big);
+}
+</script>
+<script src="site.js"></script>
 </body>
 </html>
